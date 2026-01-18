@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="github.css">
+    <title>DevFinder | Miracle Codes</title>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search GitHub username...">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div class="profile-card">
+            
+            <div class="header">
+                <img id="avatar" src="https://github.com/octocat.png" alt="User Avatar">
+                <div class="user-info">
+                    <h1 id="name">The Octocat</h1>
+                    <h3 id="username">@octocat</h3>
+                    <p>Joined <span id="date">25 Jan 2011</span></p>
+                </div>
+            </div>
+
+            <p id="bio">This profile has no bio (yet).</p>
+
+            <div class="stats-container">
+                <div class="stat-box">
+                    <span>Repos</span>
+                    <strong id="repos">8</strong>
+                </div>
+                <div class="stat-box">
+                    <span>Followers</span>
+                    <strong id="followers">3938</strong>
+                </div>
+                <div class="stat-box">
+                    <span>Following</span>
+                    <strong id="following">9</strong>
+                </div>
+            </div>
+
+            <div style="margin-top: 20px; color: var(--gray); font-size: 14px;">
+                <p>📍 <span id="location">San Francisco</span></p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="github.js"></script>
+</body>
+</html>

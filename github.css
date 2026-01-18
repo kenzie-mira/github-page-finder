@@ -1,0 +1,166 @@
+        :root {
+            --bg: #141D2F;
+            --card: #1E2A47;
+            --text: #FFFFFF;
+            --blue: #0079FF;
+            --gray: #dbdbdb;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+            padding: 20px;
+        }
+
+        .search-container {
+            background-color: var(--card);
+            border-radius: 15px;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 20px -10px rgba(0, 0, 0, 0.5);
+        }
+
+        input {
+            background: transparent;
+            border: none;
+            color: white;
+            width: 70%;
+            font-size: 16px;
+            padding-left: 10px;
+            outline: none;
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: var(--blue);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        .profile-card {
+            background-color: var(--card);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 20px -10px rgba(0, 0, 0, 0.5);
+        }
+
+        .header {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        #avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 2px solid var(--blue);
+        }
+
+        .user-info h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .user-info h3 {
+            margin: 5px 0;
+            color: var(--blue);
+            font-size: 16px;
+        }
+
+        .user-info p {
+            font-size: 14px;
+            color: var(--gray);
+        }
+
+        #bio {
+            margin-top: 20px;
+            line-height: 1.5;
+            color: var(--gray);
+        }
+
+
+        .stats-container {
+            background-color: var(--bg);
+            border-radius: 10px;
+            padding: 15px;
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+
+        .stat-box span {
+            display: block;
+            font-size: 12px;
+            color: var(--gray);
+        }
+
+        .stat-box strong {
+            font-size: 20px;
+            display: block;
+            margin-top: 5px;
+        }
+
+        .error {
+            border: 1px solid red;
+        }
+
+        @media screen and (max-width: 600px) {
+
+            .search-container {
+                padding: 5px;
+            }
+
+            button {
+                padding: 10px 15px;
+                font-size: 14px;
+            }
+
+            .header {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+
+            .user-info h1 {
+                font-size: 20px;
+            }
+
+            .stats-container {
+                padding: 10px;
+                gap: 5px;
+            }
+
+            .stat-box strong {
+                font-size: 16px;
+            }
+
+
+            #avatar {
+                width: 80px;
+                height: 80px;
+                margin: 0 auto;
+            }
+        }
