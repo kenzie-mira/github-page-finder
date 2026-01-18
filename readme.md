@@ -2,7 +2,7 @@
 
 A fully responsive web application that utilizes the GitHub REST API to search for users and display their profile data in real-time. Built with vanilla JavaScript, this tool features a custom "Dark Mode" UI and robust error handling.
 
-Live Demo: [Replace this with your Netlify Link]
+Live Demo: https://github-page-finder.vercel.app/
 
 
 ## Features
